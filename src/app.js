@@ -7,7 +7,7 @@ const app = express();
 app.use(express.json()); // parses JSON bodies
 app.use(morgan("dev")); // logs every request
 // register routes
-// app.use("/api/students", studentRoutes);
+app.use("/api/students", studentRoutes);
 // central error handler
 // app.use(errorHandler);
 export default app;
